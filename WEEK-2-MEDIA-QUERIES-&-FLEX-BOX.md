@@ -1,0 +1,7 @@
+I began utilizing flex box on my portfolio page setup (this was when I first wanted to make a portfolio for my midterm) and found that it was a bit hard implementing the knowledge I got from the flexfrog game and replacing the knowledge I gained from my trials of fire with the craigslist site setup without utilizing flex. I eventually got some success from flex box but I need a bit more practice when it comes to implementing it in my midterm idea.
+https://github.com/nataly2852/Front-End-Web/blob/main/Exercise%2001/style.css
+For the media queries ^ I created three breakpoints to happen at intervals where the device may be a mobile phone, tablet or laptop and the breakpoints work.... However, I need to figure out how to get my nav bar to change in form with the fluidity provided by the media queries. That's another problem I will likely have when it comes to my midterm. I think what would help would be to extend the length of the nav bar as the window gets smaller and create set points for the nav topics to wrap to when adjusting window size. Right now it looks a tad bit strange when you resize everything.
+I've been having a bit of trouble trying to set the website between two different monitor sizes because I work on my pc in my dorm and my laptop which both have different monitor sizes. So while the website might look right on my laptop, it does not look right on my pc monitor. 
+Midterm Challenges: 
+Make nav bar adjustable with viewpoint
+Make Website Setup responsive to various monitor sizes
