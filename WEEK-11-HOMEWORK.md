@@ -1,0 +1,9 @@
+<img width="564" height="1345" alt="image" src="https://github.com/user-attachments/assets/98fcece1-ed09-4d3b-9449-7f8508517691" />
+Since I have moved my github MANY times, I actually lost the file location for my midterm code. Since it was a re-creation of the shop, I audited the shop website to just get a sense of how accessible the shop site is. There are a lot of Aria labels! Which I find really nice. There are zero contrast errors (which will probably be the same case for my midterm), there is a good list of structural elements and the only two alerts is skipped headings. A 10/10 is crazy in my opinion and while I hate the laser cutter site for user interfacing, the accessibility score is out of this world!
+In comparison to my final, my score is very lacking.
+<img width="2559" height="1336" alt="image" src="https://github.com/user-attachments/assets/ff47e469-c657-487b-8e91-e3eaaef68335" />
+MY ARIA LABELS ONLY SHOW IN THE DESCRIPTION IMAGE! I didn't notice this until I started documentation, but only the selected banner on page2 will have an Aria label. yippee!
+<img width="541" height="906" alt="image" src="https://github.com/user-attachments/assets/ec033eed-07cc-4ac7-94e2-ddc56df67b7b" />
+ I also received contrast errors from my color palette which is understandable due to how my assets were all hand drawn without much consideration of contrast. Only pastels were my color palette... The alternative text errors happened a lot on my page2 which were due to my header image and my background image lacking alt text. 
+While my Page2 received a score of a 5.5/10, my Page1 received a respectable score of 7.7 out of 10. Likely due to less text and headings that would require Aria labels.
+Overall, I did add aria labels as a new addition to incorporate some accessibility in my final!
